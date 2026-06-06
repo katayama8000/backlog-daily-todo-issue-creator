@@ -1,7 +1,8 @@
 name: Create Backlog Issue
 
 on:
-  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
 
 jobs:
   create-issue:
@@ -26,4 +27,4 @@ jobs:
             - [ ] Don't use my smartphone after 11 p.m.
                 - [ ] I can still use it for listening to music or the radio.
             - [ ] Keep my smartphone away from my bed.
-            - [ ] Don't work after 10 p.m.
+            - [ ] Do not work after 10 p.m.
