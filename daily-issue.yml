@@ -1,0 +1,29 @@
+name: Create Backlog Issue
+
+on:
+  workflow_dispatch:
+
+jobs:
+  create-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Create a new Backlog issue
+        uses: katayama8000/backlog-issue-creator@0.3.2
+        with:
+          backlog_domain: 'tatsufumi.backlog.com'
+          api_key: ${{ secrets.BACKLOG_API_KEY }}
+          project_id: '665456'
+          issue_type_id: '3529949'
+          summary: 'Daily Routine: Healthy Habits Checklist'
+          priority_id: '3'
+          description: |
+            Here is my to-do list for avoiding that situation:
+            - [ ] Get up by 8:45.
+            - [ ] Go outside right after I wake up.
+            - [ ] Don't use my smartphone after 11 p.m.
+                - [ ] I can still use it for listening to music or the radio.
+            - [ ] Keep my smartphone away from my bed.
+            - [ ] Don't work after 10 p.m.
