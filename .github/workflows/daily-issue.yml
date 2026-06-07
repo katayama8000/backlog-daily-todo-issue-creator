@@ -19,7 +19,7 @@ jobs:
           api_key: ${{ secrets.BACKLOG_API_KEY }}
           project_id: '665456'
           issue_type_id: '3529949'
-          summary: 'Daily Routine: Healthy Habits Checklist - $(TZ="Asia/Tokyo" date +%Y-%m-%d)'
+          summary: 'Daily Routine: Healthy Habits Checklist'
           priority_id: '3'
           description: |
             Here is my to-do list for avoiding that situation:
